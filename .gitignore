@@ -1,0 +1,42 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+*.pfx
+*.p12
+credentials.json
+connections.toml
+config.toml
+secrets/
+
+# Generated datasets
+data/raw/
+data/incremental/
+*.csv
+*.parquet
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
